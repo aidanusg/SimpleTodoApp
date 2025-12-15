@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">TodoApp</string>
+    <string name="new_note">Новая заметка</string>
+    <string name="title">Название</string>
+    <string name="content">Содержание</string>
+    <string name="cancel">Отмена</string>
+    <string name="add">Добавить</string>
+    <string name="edit_note">Редактировать заметку</string>
+    <string name="save">Сохранить</string>
+    <string name="note_not_found">Заметка не найдена</string>
+    <string name="back">Назад</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="empty_note">Заметка пуста</string>
+    <string name="notes">Заметки</string>
+    <string name="add_note">Добавить заметку</string>
+    <string name="no_notes">Нет заметок</string>
+    <string name="task_not_found">Задача не найдена</string>
+    <string name="no_description">Нет описания</string>
+    <string name="new_task">Новая задача</string>
+    <string name="description">Описание</string>
+    <string name="select_deadline">Выбрать дедлайн</string>
+    <string name="ok">OK</string>
+    <string name="deadline_not_set">Дедлайн не установлен</string>
+    <string name="deadline_set">Дедлайн: %1$s</string>
+    <string name="change">Изменить</string>
+    <string name="tasks">Задачи</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="no_tasks">Нет задач</string>
+    <string name="select_date">Выберите дату</string>
+    <string name="select">Выбрать</string>
+    <string name="deadline_overdue">Дедлайн просрочен</string>
+    <string name="less_than_a_day">меньше дня</string>
+    <string name="days_remaining">Осталось %s</string>
+    <string name="deadline_due_date">Дедлайн до %s</string>
+    <plurals name="days">
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+    </plurals>
+</resources>
